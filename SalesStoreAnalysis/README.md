@@ -58,62 +58,62 @@ Based on 2,000 transactions after cleaning. Revenue figures cover the 477 delive
 ### Part 1: Create Table and Load Data
 
 #### Create Table
-![Create Table](screenshots/p1_create_table.png)
+![Create Table](Screenshots/p1_create_table.png)
 
 #### Load Data
-![Load Data](screenshots/p1_load_data.png)
+![Load Data](Screenshots/p1_load_data.png)
 
 ### Part 2: Data Cleaning
 
 #### Duplicate Check
-![Duplicate Check](screenshots/p2_duplicates.png)
+![Duplicate Check](Screenshots/p2_duplicates.png)
 
 #### Renamed Columns
-![Renamed Columns](screenshots/p2_column_names.png)
+![Renamed Columns](Screenshots/p2_column_names.png)
 
 #### Data Types
-![Data Types](screenshots/p2_data_types.png)
+![Data Types](Screenshots/p2_data_types.png)
 
 #### NULL Counts
-![NULL Counts](screenshots/p2_null_counts.png)
+![NULL Counts](Screenshots/p2_null_counts.png)
 
 #### NULL Treatment
-![NULL Treatment](screenshots/p2_null_treatment.png)
+![NULL Treatment](Screenshots/p2_null_treatment.png)
 
 #### Standardised Values
-![Standardised Values](screenshots/p2_standardised_values.png)
+![Standardised Values](Screenshots/p2_standardised_values.png)
 
 ### Part 3: Business Analysis
 
 #### Top 5 Products
-![Top 5 Products](screenshots/q1_top_products.png)
+![Top 5 Products](Screenshots/Top_5_Products.png)
 
 #### Most Cancelled Products
-![Most Cancelled Products](screenshots/q2_cancelled_products.png)
+![Most Cancelled Products](Screenshots/Most_Cancelled_Products.png)
 
 #### Busiest Time of Day
-![Busiest Time of Day](screenshots/q3_time_of_day.png)
+![Busiest Time of Day](Screenshots/Busiest_Time_of_Day.png)
 
 #### Top 5 Customers
-![Top 5 Customers](screenshots/q4_top_customers.png)
+![Top 5 Customers](Screenshots/Top_5_Customers.png)
 
 #### Revenue by Category
-![Revenue by Category](screenshots/q5_category_revenue.png)
+![Revenue by Category](Screenshots/Revenue_by_Category.png)
 
 #### Cancellation and Return Rates
-![Cancellation and Return Rates](screenshots/q6_cancel_return_rates.png)
+![Cancellation and Return Rates](Screenshots/Cancellation_and_Return_Rates.png)
 
 #### Payment Modes
-![Payment Modes](screenshots/q7_payment_modes.png)
+![Payment Modes](Screenshots/Payment_Modes.png)
 
 #### Spending by Age Group
-![Spending by Age Group](screenshots/q8_age_group.png)
+![Spending by Age Group](Screenshots/Spending_by_Age_Group.png)
 
 #### Monthly Sales Trend
-![Monthly Sales Trend](screenshots/q9_monthly_sales.png)
+![Monthly Sales Trend](Screenshots/Monthly_Sales_Trend.png)
 
 #### Category Preference by Gender
-![Category Preference by Gender](screenshots/q10_gender_category.png)
+![Category Preference by Gender](Screenshots/Category_Preference_by_Gender.png)
 
 ## SQL Concepts Used
 - Aggregate functions and `GROUP BY`
